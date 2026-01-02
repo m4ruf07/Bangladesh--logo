@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bangladesh Logo</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #f4f4f4;
+            font-family: Arial, sans-serif;
+        }
+
+        .logo {
+            width: 300px;
+            height: 200px;
+            background: #006a4e; /* Bangladesh Green */
+            position: relative;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .logo:hover {
+            transform: scale(1.05);
+        }
+
+        .circle {
+            width: 90px;
+            height: 90px;
+            background: #f42a41; /* Bangladesh Red */
+            border-radius: 50%;
+            position: absolute;
+            left: 85px;
+            top: 55px;
+        }
+
+        .text {
+            position: absolute;
+            bottom: 12px;
+            width: 100%;
+            text-align: center;
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="logo" onclick="showMessage()">
+        <div class="circle"></div>
+        <div class="text">BANGLADESH</div>
+    </div>
+
+    <script>
+        function showMessage() {
+            alert("🇧🇩 Proud to be Bangladeshi!");
+        }
+    </script>
+
+</body>
+</html>
